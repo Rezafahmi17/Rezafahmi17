@@ -129,7 +129,7 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rezafahmi17&theme=chartreuse-dark&hide_border=false&area=true&custom_title=Reza%20Fahmi%20Alkhamdani's%20Contribution%20Activity%20Graph" alt="Reza Fahmi Alkhamdani's Contribution Activity Graph" />
+  <img width="100%" src="./assets/contribution-activity-graph.svg" alt="Reza Fahmi Alkhamdani's Contribution Activity Graph" />
 </p>
 
 <div align="center">
